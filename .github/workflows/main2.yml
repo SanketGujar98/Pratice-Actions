@@ -3,8 +3,7 @@ name: schedule-workflow
 
 on:
   schedule:
-    - cron: "35 6 * * *"
-
+    - cron: "46 6 * * *"
   workflow_dispatch:
 
 jobs:
