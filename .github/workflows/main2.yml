@@ -3,7 +3,8 @@ name: schedule-workflow
 
 on:
   schedule:
-    - cron: "30 18 * * *"
+    - cron: "30 12 * * *"
+      timezone: "Asia/Kolkata"
   workflow_dispatch:
 
 jobs:
